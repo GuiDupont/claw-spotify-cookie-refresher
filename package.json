@@ -1,0 +1,13 @@
+{
+  "name": "claw-spotify-cookie-refresher",
+  "version": "1.0.0",
+  "description": "Puppeteer script to refresh Spotify sp_dc/sp_t cookies",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^22.0.0"
+  },
+  "license": "MIT"
+}
